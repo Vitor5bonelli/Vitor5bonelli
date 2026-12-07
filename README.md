@@ -6,7 +6,7 @@
   <br>
   I have a lot of different interests on IT, but i mostly wanna focus on <b>Web Dev</b> and <b>Cybersecurity</b> 💾
   <br>
-  Making projects @ [Viktra](www.viktra.com.br)
+  Making projects @ [Viktra](https://www.viktra.com.br)
 </div>
 
 <h3 align=center>Cool Links</h3>
