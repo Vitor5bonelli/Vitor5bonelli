@@ -16,11 +16,3 @@
 </div>
 
 ---
-<div align="center">
-  
-  ![Vitor's Github stats](https://github-readme-stats.vercel.app/api?username=Vitor5Bonelli&show_icons=true&theme=great-gatsby&rank_icon=github)
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Vitor5Bonelli&theme=great-gatsby&layout=compact)
-
-</div>
-
----
