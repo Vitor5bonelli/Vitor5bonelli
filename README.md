@@ -5,6 +5,8 @@
   I'm a graduate student in <i>System Analysis and Development</i>, from <b>IFSP-SCL</b> 📚
   <br>
   I have a lot of different interests on IT, but i mostly wanna focus on <b>Web Dev</b> and <b>Cybersecurity</b> 💾
+  <br>
+  Making projects @ [Viktra](www.viktra.com.br)
 </div>
 
 <h3 align=center>Cool Links</h3>
